@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="ABC College - Admissions" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABC College | Admissions</title>
+</head>
+<body>
+<header>
+  <img src="assets/logo.png" alt="ABC College Logo" width="56" height="56" />
+  <h1>ABC College</h1>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="departments.html">Departments</a> |
+    <a href="courses.html">Courses</a> |
+    <a href="admissions.html">Admissions</a> |
+    <a href="events.html">Events</a> |
+    <a href="placements.html">Placements</a> |
+    <a href="faculty.html">Faculty</a> |
+    <a href="contact.html">Contact</a>
+  </nav>
+  <hr />
+</header>
+
+<main>
+  <section>
+    <h2>Admissions 2025</h2>
+    <!-- TODO(13): Insert process image exactly -->
+    <!-- TODO(13A) --><img src="assets/admissions_steps.jpg" alt="admission process">
+    <p>Applications are invited for UG and PG programs. Read instructions carefully.</p>
+  </section>
+
+  <section>
+    <h2>Application Form</h2>
+    <form action="submit_application.html" method="post">
+      <!-- TODO(14): Add fieldset Personal Details -->
+      <!-- TODO(14A) --><fieldset>
+        <legend>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name"> <br><br>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email"><br><br>
+          <label for="phone">phone number:</label>
+          <input type="number" id="phone" name="phone">
+        </legend>
+      </fieldset>
+      <!-- TODO(14B) -->
+      <!-- TODO(14C) -->
+
+      <!-- TODO(15): Add fieldset Program Preferences (select + datalist) -->
+      <!-- TODO(15A) -->
+      <!-- TODO(15B) -->
+       <fieldset>
+    <legend>Program Preferences</legend>
+    
+    <label for="program">Select Program:</label>
+    <select id="program" name="program">
+      <option value="cse">Computer Science</option>
+      <option value="ece">Electronics</option>
+      <option value="mech">Mechanical</option>
+      <option value="civil">Civil</option>
+    </select>
+    <br><br>
+
+    <label for="intake">Preferred Intake:</label>
+    <input list="intakes" id="intake" name="intake">
+    <datalist id="intakes">
+      <option value="Fall 2025">
+      <option value="Spring 2026">
+      <option value="Summer 2026">
+      <option value="Winter 2026">
+    </datalist>
+  </fieldset>
+  <br>
+
+      <!-- TODO(16): Add fieldset Other Info (number, checkbox, file) -->
+      <!-- TODO(16A) -->
+      <!-- TODO(16B) -->
+      <!-- TODO(16C) -->
+        <fieldset>
+    <legend>Other Information</legend>
+    
+    <label for="score">Entrance Score:</label>
+    <input type="number" id="score" name="score" min="0" max="100"><br><br>
+    
+    <label for="hostel">Hostel Required:</label>
+    <input type="checkbox" id="hostel" name="hostel"><br><br>
+    
+    <label for="resume">Upload Resume:</label>
+    <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+  </fieldset>
+  <br>
+
+      <!-- TODO(17): Add submit and reset buttons -->
+      <!-- TODO(17A) -->
+      <!-- TODO(17B) -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <br><br>
+
+    </form>
+  </section>
+
+  <section>
+    <h2>Application Progress</h2>
+    <!-- TODO(18): Add progress and meter exactly -->
+    <!-- TODO(18A) -->
+    <!-- TODO(18B) -->
+     <label for="applicationProgress">Application Progress:</label>
+     <progress id="applicationProgress" value="50" max="100"></progress>
+     <br><br>
+
+     <label for="seatFilling">Seat Filling:</label>
+     <meter id="seatFilling" value="0.7" min="0" max="1" optimum="0.9">70%</meter>
+  </section>
+</main>
+<footer>
+  <hr />
+  <address>ABC College, Knowledge Avenue, Hyderabad, India • +91-40-1234-5678</address>
+  <p>&copy; 2025 ABC College. All rights reserved.</p>
+</footer>
+</body>
+</html>
